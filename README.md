@@ -1,4 +1,4 @@
-# Hi 👋, I'm Roshail Tanvir
+# Hi 👋, I'm Roshail 
 ### Aspiring Full Stack Developer | CS Student @ University of Bahrain
 
 ## 🌐 Socials:
