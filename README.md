@@ -1,5 +1,5 @@
 # Hi 👋, I'm Roshail 
-### Aspiring Full Stack Developer | CS Student @ University of Bahrain
+### Aspiring Developer | CS Student @ University of Bahrain
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/roshailtanvir) 
